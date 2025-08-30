@@ -1,0 +1,1 @@
+    import ReconnectingWebSocket from 'reconnecting-websocket'; export function createWS(){ const proto = location.protocol==='https:'?'wss':'ws'; const url = proto+'://'+location.hostname+':5000'; return new ReconnectingWebSocket(url); }
