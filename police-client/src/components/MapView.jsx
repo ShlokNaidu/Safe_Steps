@@ -57,7 +57,7 @@ function MapView({ reports }) {
     <MapContainer
       center={userLocation}
       zoom={13}
-      className="h-full w-full rounded-xl shadow-lg"
+      className="h-full w-full min-h-[200px] rounded-xl shadow-lg"
     >
       <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
       <AutoZoom position={userLocation} />

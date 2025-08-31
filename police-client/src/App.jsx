@@ -74,11 +74,11 @@ function App() {
   };
 
   return (
-    <div className="flex gap-4 p-4 h-screen bg-gray-100">
-      <div className="flex-1 h-full">
+    <div className="flex flex-col lg:flex-row gap-4 p-2 md:p-4 h-screen bg-gray-100">
+      <div className="flex-1 h-1/2 lg:h-full min-h-[250px]">
         <MapView reports={reports} center={userLocation} zoom={13} />
       </div>
-      <div className="w-[400px] h-full overflow-y-auto">
+      <div className="w-full lg:w-[400px] h-1/2 lg:h-full overflow-y-auto">
         <ReportList reports={reports} resolveReport={resolveReport} />
       </div>
     </div>
